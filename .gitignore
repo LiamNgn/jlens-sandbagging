@@ -1,0 +1,17 @@
+.venv/
+jacobian-lens/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+src/ls
+notes/spar-mentors.md
+notes/attempts/m2-proposal.md
+results_summary.md
+results_content_readout.md
+queued_fixes.md
+histograms_300.png
+*.pdf
+PLAN.md
+SCHEDULE.md
+notes/
